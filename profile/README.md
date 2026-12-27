@@ -38,6 +38,7 @@ Nothing to install. Every app is one file, named by the hash of its bytes.
 | Read the code | [Hologram](https://github.com/Hologram-Technologies/Hologram), the one main repository |
 | See what is proved, and what is not | [How it is checked](https://github.com/Hologram-Technologies/Hologram#how-it-is-checked) |
 | Know the limits | [Known limits](https://github.com/Hologram-Technologies/Hologram/blob/main/hosts/web/README.md#known-limits) |
+| See past projects | [Hologram Labs](https://github.com/hologram-labs) |
 | Help build it | [Contributing](https://github.com/Hologram-Technologies/Hologram/blob/main/.github/CONTRIBUTING.md) |
 | Report a security fault, privately | [Security](https://github.com/Hologram-Technologies/Hologram/blob/main/SECURITY.md) |
 
