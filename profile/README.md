@@ -8,8 +8,12 @@
 <h3 align="center">What if you could check your computer, instead of trusting it?</h3>
 
 <p align="center">
-Hologram is a computer that opens in a browser tab: apps, files, a terminal, Linux, and Q, an AI agent.<br>
-Nothing to install. Every app is one file, named by the hash of its bytes.
+Every app in Hologram is named by a fingerprint of its contents. Change anything, and the name no longer matches.<br>
+The main rules for what an app may do are written so that a computer can prove them.
+</p>
+
+<p align="center">
+You get apps, files, a terminal, Linux and an AI agent in one browser tab. There is nothing to install.
 </p>
 
 <p align="center">
@@ -20,26 +24,18 @@ Nothing to install. Every app is one file, named by the hash of its bytes.
 
 <br>
 
-<p align="center"><a href="https://github.com/Hologram-Technologies/Hologram"><img src="https://raw.githubusercontent.com/Hologram-Technologies/Hologram/main/model/foundation/brand/generated/Hologram_Readme_Demo.svg" alt="Creating a Hologram app and proving it with prism-code" width="720"></a></p>
-
-## How it works
-
-**Written.** The rules are models in [LexLean](https://github.com/UOR-Foundation/lexlean), a language whose claims a computer can check.
-
-**Proved.** Lean, a proof checker, proves the claims marked as proved. The code around them is tested, not proved.
-
-**Named.** Change one byte of an app and its name no longer fits.
-
-## Start here
-
-| To | Go to |
-| :-- | :-- |
-| See what is proved, and what is not | [How it is checked](https://github.com/Hologram-Technologies/Hologram#how-it-is-checked) |
-| Know the limits | [Known limits](https://github.com/Hologram-Technologies/Hologram/blob/main/hosts/web/README.md#known-limits) |
-| See past projects | [Hologram Labs](https://github.com/hologram-labs) |
-| Help build it | [Contributing](https://github.com/Hologram-Technologies/Hologram/blob/main/.github/CONTRIBUTING.md) |
-| Report a security fault, privately | [Security](https://github.com/Hologram-Technologies/Hologram/blob/main/SECURITY.md) |
+<p align="center"><a href="https://github.com/Hologram-Technologies/Hologram"><img src="https://raw.githubusercontent.com/Hologram-Technologies/Hologram/main/model/foundation/brand/generated/Hologram_Readme_Demo.svg" alt="Creating a Hologram app and proving its rules" width="720"></a></p>
 
 <br>
 
-<p align="center"><sub>Hologram is early, not yet a product. Our own code is Apache-2.0. Built on the open work of the <a href="https://github.com/UOR-Foundation">UOR Foundation</a>.</sub></p>
+<p align="center">
+Hologram is early, not yet a finished product. See <a href="https://github.com/Hologram-Technologies/Hologram#how-it-is-checked">what is proved and what is only tested</a>, and the <a href="https://github.com/Hologram-Technologies/Hologram/blob/main/hosts/web/README.md#known-limits">known limits</a>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Hologram-Technologies/Hologram/blob/main/.github/CONTRIBUTING.md">Contribute</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Hologram-Technologies/Hologram/blob/main/SECURITY.md">Report a security problem</a> &nbsp;·&nbsp;
+  <a href="https://github.com/hologram-labs">Earlier projects</a>
+</p>
+
+<p align="center"><sub>Built on the open work of the <a href="https://github.com/UOR-Foundation">UOR Foundation</a>.</sub></p>
