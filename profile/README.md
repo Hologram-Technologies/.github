@@ -34,16 +34,8 @@ Hologram is early, not yet a finished product. See <a href="https://github.com/H
 
 <p align="center">
   <a href="https://github.com/Hologram-Technologies/Hologram/blob/main/.github/CONTRIBUTING.md">Contribute</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Hologram-Technologies/Hologram/blob/main/SECURITY.md">Report a security problem</a>
+  <a href="https://github.com/Hologram-Technologies/Hologram/blob/main/SECURITY.md">Report a security problem</a> &nbsp;·&nbsp;
+  <a href="https://github.com/hologram-labs">Earlier projects</a>
 </p>
 
 <p align="center"><sub>Built on the open work of the <a href="https://github.com/UOR-Foundation">UOR Foundation</a>.</sub></p>
-
-<p align="center">
-<a href="https://github.com/hologram-labs">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hologram-Technologies/.github/main/profile/labs-card-dark.svg">
-  <img alt="Hologram Labs: earlier projects, open to read" src="https://raw.githubusercontent.com/Hologram-Technologies/.github/main/profile/labs-card-light.svg" width="640">
-</picture>
-</a>
-</p>
